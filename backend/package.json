@@ -35,7 +35,7 @@
     "random-word-slugs": "^0.1.6",
     "reflect-metadata": "^0.1.13",
     "shortid": "^2.2.16",
-    "socket.io": "^4.5.4",
+    "socket.io": "^4.8.4",
     "type-graphql": "^2.0.0-beta.1",
     "typeorm": "0.3.11",
     "uuid": "^9.0.0"
